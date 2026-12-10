@@ -85,6 +85,7 @@
           asus-zenbook-um6702 = import ./asus/zenbook/um6702;
           asus-zenbook-ux371 = import ./asus/zenbook/ux371;
           asus-zenbook-ux535 = import ./asus/zenbook/ux535;
+          asus-zenbook-ux5406s = import ./asus/zenbook/ux5406s;
           asus-zenbook-ux481-intelgpu = import ./asus/zenbook/ux481/intelgpu;
           asus-zenbook-ux481-nvidia = import ./asus/zenbook/ux481/nvidia;
           asus-zephyrus-ga401iv = import ./asus/zephyrus/ga401iv;

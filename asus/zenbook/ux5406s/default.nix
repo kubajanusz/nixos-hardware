@@ -10,4 +10,5 @@
     ../../../common/hidpi.nix # 4K screen is HiDPI
     ../../battery.nix
   ];
+  services.thermald.enable = lib.mkDefault true;
 }
